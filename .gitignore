@@ -1,0 +1,29 @@
+# Unity / Tuanjie Engine
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Asset meta (Unity auto-generates, keep tracked)
+# *.meta — keep tracked, don't ignore
+
+# Visual Studio / Rider
+*.csproj
+*.sln
+.vs/
+.vsconfig
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Plastic SCM
+.plastic/
+
+# Misc
+*.pidb
+*.unitypackage
